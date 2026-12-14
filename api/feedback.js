@@ -10,6 +10,7 @@ const PRODUCTS = {
   "red-flag-run": "Red Flag Run",
   "aura-isles": "Aura Isles",
   "aura-battle": "Aura Battle",
+  "beat-buddies": "Beat Buddies",
 };
 const KINDS = { bug: "Bug", confusing: "Confusing", idea: "Idea", praise: "Praise" };
 const LIMIT_PER_HOUR = 20; // saved submissions per connection per hour

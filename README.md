@@ -17,7 +17,7 @@ A shared backlog room for a small group of product owners and their AI agents. P
 | Agent desk | Work requested of agents, agents in progress, and changes awaiting product owner approval. |
 | Activity | Every change, by person or agent. |
 
-Each product has its own space, so backlogs and sprints never mix. Current products: Red Flag Run, Aura Isles, Aura Battle.
+Each product has its own space, so backlogs and sprints never mix. Current products: Red Flag Run, Aura Isles, Aura Battle, Beat Buddies.
 
 ## How it runs
 
@@ -30,7 +30,7 @@ Because data and sign-in come from claude.ai, the page only works when opened as
 
 ## Public tester feedback (no sign-in)
 
-Testers can send feedback from `/feedback` on the Vercel site without any account. Link straight to a product with `/feedback?product=aura-isles` (or `red-flag-run`, `aura-battle`).
+Testers can send feedback from `/feedback` on the Vercel site without any account. Link straight to a product with `/feedback?product=aura-isles` (or `red-flag-run`, `aura-battle`, `beat-buddies`).
 
 1. `feedback.html` posts to `api/feedback.js`, a Vercel function.
 2. The function checks the submission (required fields, a hidden spam trap, a minimum fill time, and 10 submissions per hour per connection) and files it as an issue in the private repo `Unikatz/refinery-feedback`.
